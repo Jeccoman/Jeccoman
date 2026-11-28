@@ -1,15 +1,2 @@
-### Merged into projects I don't own
-
-| Project | What I changed |
-|---|---|
-| [**supabase/etl**](https://github.com/supabase/etl) | [#1126](https://github.com/supabase/etl/pull/1126) maintained MinIO images for the local stack · [#1128](https://github.com/supabase/etl/pull/1128) isolate each ClickHouse benchmark sample in its own database |
-| [**tursodatabase/turso**](https://github.com/tursodatabase/turso) | [#10012](https://github.com/tursodatabase/turso/pull/10012) stop `integrity_check` looping on a cyclic freeblock list · [#10521](https://github.com/tursodatabase/turso/pull/10521) BLOB arguments of `concat_ws()` · [#10523](https://github.com/tursodatabase/turso/pull/10523) negative decimal `ADD COLUMN` defaults |
-| [**richiemcilroy/Tov**](https://github.com/richiemcilroy/Tov) | [#74](https://github.com/richiemcilroy/Tov/pull/74) codegen initialises constants in dependency order |
-
-### Toolbox
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=ts,nodejs,react,nextjs,rust,python,php,laravel,go,dart,flutter,kotlin&perline=12" alt="Languages and frameworks" />
-<br><br>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,firebase,docker,aws,githubactions,vercel,linux&perline=9" alt="Data and infrastructure" />
-</p>
+𝐼 𝑎𝑚 𝑎 𝑀𝑎𝑛 𝑜𝑓 𝐹𝑜𝑟𝑡𝑢𝑛𝑒, 𝑎𝑛𝑑 𝐼 𝑚𝑢𝑠𝑡 𝑠𝑒𝑒𝑘 𝑚𝑦 𝐹𝑜𝑟𝑡𝑢𝑛𝑒.
+Reach out jeccopatrick@outlook.com
