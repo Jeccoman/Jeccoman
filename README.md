@@ -1,17 +1,3 @@
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=900&color=F97316&center=true&vCenter=true&width=720&lines=Jacob+Mwatonoka;I+take+software+from+prototype+to+production;Rust+%C2%B7+TypeScript+%C2%B7+Flutter+%C2%B7+AI+agents;Shipping+from+Dar+es+Salaam+%F0%9F%87%B9%F0%9F%87%BF" alt="Jacob Mwatonoka" />
-
-<p><i>I am a Man of Fortune, and I must seek my Fortune.</i></p>
-
-<a href="https://jacob.aimsoftwares.com"><img src="https://img.shields.io/badge/Portfolio-jacob.aimsoftwares.com-111?style=for-the-badge" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/jacob-mwatonoka-a14596298"><img src="https://img.shields.io/badge/LinkedIn-Jacob_Mwatonoka-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:jeccopatrick@outlook.com"><img src="https://img.shields.io/badge/Email-jeccopatrick%40outlook.com-F97316?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
-
-</div>
-
----
-
 ### Merged into projects I don't own
 
 | Project | What I changed |
