@@ -29,8 +29,6 @@ Full-stack engineer in **Dar es Salaam, Tanzania (UTC+3)** with 4+ years shippin
 | [**tursodatabase/turso**](https://github.com/tursodatabase/turso) | [#10012](https://github.com/tursodatabase/turso/pull/10012) stop `integrity_check` looping on a cyclic freeblock list · [#10521](https://github.com/tursodatabase/turso/pull/10521) BLOB arguments of `concat_ws()` · [#10523](https://github.com/tursodatabase/turso/pull/10523) negative decimal `ADD COLUMN` defaults |
 | [**richiemcilroy/Tov**](https://github.com/richiemcilroy/Tov) | [#74](https://github.com/richiemcilroy/Tov/pull/74) codegen initialises constants in dependency order |
 
-**Open now:** [serpapi-rust#5](https://github.com/serpapi/serpapi-rust/pull/5) `Send + Sync` client errors · [shorebird#4363](https://github.com/shorebirdtech/shorebird/pull/4363) pick the release once for multi-platform patches · [whatsapp-cloud-api-js#25](https://github.com/gokapso/whatsapp-cloud-api-js/pull/25) keep WhatsApp Flow data keys as written
-
 ### Toolbox
 
 <p align="center">
