@@ -31,39 +31,6 @@ Full-stack engineer in **Dar es Salaam, Tanzania (UTC+3)** with 4+ years shippin
 
 **Open now:** [serpapi-rust#5](https://github.com/serpapi/serpapi-rust/pull/5) `Send + Sync` client errors · [shorebird#4363](https://github.com/shorebirdtech/shorebird/pull/4363) pick the release once for multi-platform patches · [whatsapp-cloud-api-js#25](https://github.com/gokapso/whatsapp-cloud-api-js/pull/25) keep WhatsApp Flow data keys as written
 
-### Things I've built
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**[Context](https://github.com/Jeccoman/context-panel)** · Atlassian Forge
-<br>Stops teams solving the same Jira problem twice. One app, three surfaces: Jira panel, Rovo agent and MCP server. Offline eval on a held-out set: top-1 **44% → 88%**.
-
-</td>
-<td width="50%" valign="top">
-
-**[qvac-tool-eval](https://github.com/Jeccoman/qvac-tool-eval)** · Benchmark
-<br>Two local inference SDKs, same model, same tool-calling test set. Same accuracy (~87% held-out); a shared KV cache cut time-to-first-token from **2.41 s to 0.10 s**.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**[Overseer](https://github.com/Revaycolizer/overseer)** · Rust AI agent (co-owner)
-<br>Local-first desktop agent. Built its tool-calling eval harness: held-out accuracy **62% → 89%**. Shipped an Otari integration with routing, guardrails and budgets.
-
-</td>
-<td valign="top">
-
-**Afrobox** · Flutter + Laravel
-<br>Creator monetisation platform for Clouds Media Group, live on Google Play, running on MySQL and AWS.
-
-</td>
-</tr>
-</table>
-
 ### Toolbox
 
 <p align="center">
