@@ -12,15 +12,6 @@
 
 ---
 
-### Hi, I'm Jacob
-
-Full-stack engineer in **Dar es Salaam, Tanzania (UTC+3)** with 4+ years shipping software people pay with, ride in and rely on. I like the unglamorous part that makes a product trustworthy: the money path, the security rules, the release pipeline, and the test that proves it still works tomorrow.
-
-- 🚕 **Now:** Mobile and backend engineer at **SasaRide**, a ride-hailing super app. 155+ merged PRs covering fares, wallets, payouts, live trip maps and releases.
-- 🧪 **Obsessed with:** measuring instead of guessing. I build evaluation harnesses on held-out data before I trust a model, a ranking or my own code.
-- 🦀 **Learning in public:** Rust database internals, AI agents and MCP.
-- 🤝 **Open to:** remote roles and contracts with international teams.
-
 ### Merged into projects I don't own
 
 | Project | What I changed |
@@ -36,10 +27,3 @@ Full-stack engineer in **Dar es Salaam, Tanzania (UTC+3)** with 4+ years shippin
 <br><br>
 <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,firebase,docker,aws,githubactions,vercel,linux&perline=9" alt="Data and infrastructure" />
 </p>
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Jeccoman&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=transparent&title_color=F97316&icon_color=F97316" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jeccoman&layout=compact&hide_border=true&theme=transparent&title_color=F97316" alt="Top languages" />
-
-</div>
