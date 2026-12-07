@@ -28,6 +28,18 @@
   <img src="https://skillicons.dev/icons?i=flutter,dart,rust,ts,nodejs,nestjs,go,kotlin,swift,react,remix,astro,tailwind,postgres,redis,rabbitmq,docker,kubernetes,cloudflare,githubactions&perline=10" alt="Flutter, Dart, Rust, TypeScript, Node, NestJS, Go, Kotlin, Swift, React, Remix, Astro, Tailwind, PostgreSQL, Redis, RabbitMQ, Docker, Kubernetes, Cloudflare, GitHub Actions"/>
 </p>
 
+### 🧠 Skills
+
+| Area | Skills | Where I've used them |
+| --- | --- | --- |
+| **Mobile** | Flutter / Dart, Kotlin and Swift platform code, live maps and turn-by-turn navigation, background location, iOS Live Activities, push notifications, on-device ML, Android native crash debugging | A production ride-hailing app for riders and drivers |
+| **Backend** | Rust, TypeScript / NestJS, Go, REST APIs, auth with OTP over SMS, WhatsApp and email, payments and payouts, KYC flows | The same platform's services, plus [Oculus](https://github.com/Jeccoman/oculus) |
+| **Databases** | PostgreSQL (schema design, PL/pgSQL), Redis, SQLite internals, Postgres replication | Production Postgres, plus merged PRs to [Turso](https://github.com/tursodatabase/turso) and [Supabase ETL](https://github.com/supabase/etl) |
+| **AI / LLMs** | LLM apps and agents, tool calling, evals, fine-tuning open models, local inference with Ollama, WhatsApp and SMS bots, benchmarking AI code reviewers | [Overseer](https://github.com/Jeccoman/overseer-downloads), KilimoGPT |
+| **Web** | React, Remix / React Router, Astro, Tailwind CSS | [doodle-cli](https://github.com/Jeccoman/doodle-cli), [GitHub Wrapped](https://github.com/Jeccoman/github-wrapped) |
+| **DevOps** | Docker, Kubernetes, GitHub Actions, Cloudflare Workers, cross-platform release builds, Homebrew distribution | 160+ app releases, Overseer's macOS, Linux and Windows builds |
+| **How I work** | Building features from design mocks, fixing bugs from field reports and crash logs, small reviewable PRs, release management | 900+ merged PRs over the past year |
+
 ### 🧩 Things I've built
 
 | Project | What it is |
