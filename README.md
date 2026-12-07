@@ -2,7 +2,7 @@
 
 **Software engineer in Tanzania. I build mobile apps, backends, and AI tools, and ship them to production.**
 
-Right now I work on a production ride-hailing platform for East Africa, working in Flutter, Rust and Postgres: real-time trip maps and driver navigation, dispatch, in-app payments and payouts, KYC with on-device face checks, and crash fixes for low-end Android phones. I ship most weeks and take features from the design mock to a store release.
+Right now I work on a production ride-hailing platform for East Africa, built with Flutter, Rust and Postgres: real-time trip maps and driver navigation, dispatch, in-app payments and payouts, KYC with on-device face checks, and crash fixes for low-end Android phones. I ship most weeks and take features from the design mock to a store release.
 
 📫 **Open to full-time and contract roles (remote or East Africa).** Email me at **jeccopatrick@outlook.com** or visit [jacob.aimsoftwares.com](https://jacob.aimsoftwares.com/).
 
